@@ -3,7 +3,7 @@
 ## September 19th, 2016
 ## CSC 3-26
 
-* Attendance: * 
+**Attendance:** 
 
 ***
 
