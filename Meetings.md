@@ -1,25 +1,66 @@
 # Client Meeting 1
 ## September 19th, 2016 | CSC 3-26
 
-**Attendance:** 
+**Attendance: Mate, Cheng, Kevin, Adriano, Meysam, Dr. Qasim ** 
 
 ***
 
 ### Topic A: Project Overview
+1. Review project document
 
-	1. Review project document
+- Archive.org started archive websites before, and has versions of the website from previous years. Web Archiving takes a snapshot of the website. It takes everything - HTML, CSS, and images - that can help re constitute the whole website. The time machine can help you go back and see old full versions at the website. 
+- EG: The wayback machine
+- WARC is a standard file format created by archive.org. It's packaged like a zip file, but there are no GUIs to open the things. These files include all typical files
+- In terms of crawling, there are ways to scope the crawling, in order to make sure crawling isn't growing and spiralling out.
+- Python based libraries to work with the WARC files
+- Wayback machine also has a subscription service that allows Libraries to crawl whatever they want.
+- Topics of interest lately: Canadian Government, Fort McMurray Wildfires
+- webarchives.ca -- describes the entire project
+- They have crawled a huge collection of government websites, and they provide comparisons, proximity, and compare how different parties use words in political communication. This can reveal some interesting things.
+- We will be provided WARC files to work with. Collections to work with. 
+- The information can be used to see themes and patterns
+- The WARC files are at Waterloo, Dr. Qasim will get files and provide them to us. 
+
+- Working with text extraction and doing cleanup
+- two steps
+  - Extract the WARC file and then analyze it. 
+  - There will be many versions of the same website, thinking about avoiding duplication and version control.
+- There is information in the files that allow for understanding where and when they are from.
+
+- WARCat is a python library to open the files
+
+- We will be given WARC Files for testing or initial tests
 
 ### Topic B: Requirements Elicitation
+1. Functional Requirements and Features
 
-	1. Functional Requirements and Features
-	2. Quality Requirements
-	
+- Desktop application, running on Windows OR Web App with public access
+- Image Extraction: extraction of all images from a WARC File, extracted and downloadable
+- Uploading: the user will be able to upload a WARC File, and then be able to navigate into a control panel to analyze the file
+- Persistence is not-existence
+- Duplicate Text Detection - search 
+- Search engine
+
+**Requirement 1:** the user can open a WARC file to extract images out of it
+**Requirement 2:** the user can open a WARC file and the program will determine if the same content appears on multiple instances of the same website, and only show one copy of duplicated content. Style is not a matter of importance in this case.
+**Requirement 3:** The user will be able to enter a keyword or phrase into a search box to traverse the WARC file, and information matching the term will be displayed to the user.
+**Requirement 4:** Using SparkX graph library, the user will be able to show a network graph of the sources in the WARC File
+**Requirement 5:** The user will be able to call up a ranking of the most commonly used words in the WARC file
+**Requirement 6:** The system will extract archiving dates from HTML files to show the date the file was archived. The date will be shown on search results.
+**Requirement 7:** The system will be able to analyze how many times an exact match of a string occurs in the corpus of the article. 
+**Requirement 8:** The system will work nicely with Spark-notebook
+
+2. Quality Requirements
+Cancelled -- questions need to be answered before this discussion
+
 ### Topic C: Deadlines and Schedule
-
-	1. Project progression and Due Dates
-	2. Deliverables
+1. Deliverables
+To be determined.
 	
 ### Topic D: Logistics
 
-	1. Collaboration from other programmers
-	2. GitHub
+1. Collaboration from other programmers
+Non-existent
+
+2. GitHub
+Collaborators will email usernames.
