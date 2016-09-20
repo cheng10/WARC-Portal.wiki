@@ -20,15 +20,12 @@
 - We will be provided WARC files to work with. Collections to work with. 
 - The information can be used to see themes and patterns
 - The WARC files are at Waterloo, Dr. Qasim will get files and provide them to us. 
-
 - Working with text extraction and doing cleanup
 - two steps
   - Extract the WARC file and then analyze it. 
   - There will be many versions of the same website, thinking about avoiding duplication and version control.
 - There is information in the files that allow for understanding where and when they are from.
-
 - WARCat is a python library to open the files
-
 - We will be given WARC Files for testing or initial tests
 
 ### Topic B: Requirements Elicitation
@@ -58,16 +55,20 @@
 **Requirement 8:** The system will work nicely with Spark-notebook
 
 2. Quality Requirements
+
 Cancelled -- questions need to be answered before this discussion
 
 ### Topic C: Deadlines and Schedule
 1. Deliverables
+
 To be determined.
 	
 ### Topic D: Logistics
 
 1. Collaboration from other programmers
+
 Non-existent
 
 2. GitHub
+
 Collaborators will email usernames.
