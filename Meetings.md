@@ -1,7 +1,6 @@
 # Meeting 1
 ***
-## September 19th, 2016
-## CSC 3-26
+## September 19th, 2016 | CSC 3-26
 
 **Attendance:** 
 
