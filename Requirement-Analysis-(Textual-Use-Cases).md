@@ -1,5 +1,5 @@
 ## User/ Use Cases
-##### Use Case 1: User can search through web page contents extracted from WARC files by a keyword or phrase. <a name=uc1 />
+##### Use Case 1: As a User I can search through web page contents extracted from WARC files by a keyword or phrase. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
