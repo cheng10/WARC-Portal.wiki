@@ -25,5 +25,8 @@ Requirement 7: The system will be able to analyze how many times an exact match 
 Requirement 8: The system will work nicely with Spark-notebook 
 
 ## Technical Resources
+http://hadoop.apache.org/ - Hadoop guide  
+http://hipi.cs.virginia.edu/ - Image properties
+http://www.ibm.com/developerworks/library/bd-mapreduce/ - Map Reduce Resource
 
 ## Similar Products
