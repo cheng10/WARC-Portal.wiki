@@ -17,7 +17,7 @@
 ##### Test Cases
 * Do something
 
-##### Use Case 2: As a User I will not see duplicate archived pages when searching through the web archives. <a name=uc1 />
+##### Use Case 3: As a User I will not see duplicate archived pages when searching through the web archives. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
@@ -26,7 +26,7 @@
 ##### Test Cases
 * Do something
 
-##### Use Case 3: As a User I should be able to see the date when a webpage was crawled. <a name=uc1 />
+##### Use Case 4: As a User I should be able to see the date when a webpage was crawled. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
@@ -35,7 +35,7 @@
 ##### Test Cases
 * Do something
 
-##### Use Case 4: As a User I should be able to see a visualization of the link graph of the network in a collection. <a name=uc1 />
+##### Use Case 5: As a User I should be able to see a visualization of the link graph of the network in a collection. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
@@ -44,7 +44,7 @@
 ##### Test Cases
 * Do something
 
-##### Use Case 5: As a User I should be able to see a visualization of the link graph of the network in a collection. <a name=uc1 />
+##### Use Case 6: As a User I should be able to see a visualization of the link graph of the network in a collection. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
@@ -53,7 +53,7 @@
 ##### Test Cases
 * Do something
 
-##### Use Case 6: As a User I will be able to see the most used unique words in a given page. <a name=uc1 />
+##### Use Case 7: As a User I will be able to see the most used unique words in a given page. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
@@ -62,7 +62,7 @@
 ##### Test Cases
 * Do something
 
-##### Use Case 7: As a User I will be able to see a visualization (n-gram graph) of n number of search terms which charts the monthly occurrence of the search term or phrase over time from a given page and analyze it <a name=uc1 />
+##### Use Case 8: As a User I will be able to see a visualization (n-gram graph) of n number of search terms which charts the monthly occurrence of the search term or phrase over time from a given page and analyze it <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
@@ -71,7 +71,7 @@
 ##### Test Cases
 * Do something
 
-##### Use Case 7: As a User I will be able to view the analysis in a Spark Notebook <a name=uc1 />
+##### Use Case 9: As a User I will be able to view the analysis in a Spark Notebook <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
