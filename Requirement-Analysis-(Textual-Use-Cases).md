@@ -1,5 +1,5 @@
 ## User/ Use Cases
-##### User can search through web page contents extracted from WARC files by a keyword or phrase. <a name=uc1 />
+##### Use Case 1: User can search through web page contents extracted from WARC files by a keyword or phrase. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
@@ -8,37 +8,75 @@
 ##### Test Cases
 * Do something
 
-* User can search through web page contents extracted from WARC files by a keyword or phrase
+##### Use Case 2: As a User I can look through the extracted images from a webpage and look at the metadata. <a name=uc1 />
+|  Category | Description |   
+|---|---|  
+| **Assigned To** | No one |
+| **Description** | The user should be able to see the metadata of all images displayed on the page. This includes location, dates, captions. |
+| **Related Artifacts** | |
+##### Test Cases
+* Do something
 
-* As a User I can look through the extracted images from a webpage and look at the metadata.
+##### Use Case 2: As a User I will not see duplicate archived pages when searching through the web archives. <a name=uc1 />
+|  Category | Description |   
+|---|---|  
+| **Assigned To** | No one |
+| **Description** | When browsing, should not see pages that are the same. This means that the body of the HTML page matches the HTML page of another. Different style sheets with the same body content do not constitute as different pages. |
+| **Related Artifacts** | |
+##### Test Cases
+* Do something
 
-* As a User I will not see duplicate archived pages when searching through the web archives.
+##### Use Case 3: As a User I should be able to see the date when a webpage was crawled. <a name=uc1 />
+|  Category | Description |   
+|---|---|  
+| **Assigned To** | No one |
+| **Description** | We should extract the date the page was crawled form the WARC file and display the date the page was extracted in the search results. |
+| **Related Artifacts** | |
+##### Test Cases
+* Do something
 
-* As a User I should be able to see the date when a webpage was crawled.
+##### Use Case 4: As a User I should be able to see a visualization of the link graph of the network in a collection. <a name=uc1 />
+|  Category | Description |   
+|---|---|  
+| **Assigned To** | No one |
+| **Description** | We will create a graph where the nodes are the web pages and the edges are whenever a web page links to another web page. Look into using GraphX to create this visualization. |
+| **Related Artifacts** | |
+##### Test Cases
+* Do something
 
-* As a User I should be able to see a visualization of the link graph of the network in a collection.
+##### Use Case 5: As a User I should be able to see a visualization of the link graph of the network in a collection. <a name=uc1 />
+|  Category | Description |   
+|---|---|  
+| **Assigned To** | No one |
+| **Description** | We will create a graph where the nodes are the web pages and the edges are whenever a web page links to another web page. Look into using GraphX to create this visualization in conjunction with the existing Warcbase link graph extraction functionality. |
+| **Related Artifacts** | |
+##### Test Cases
+* Do something
 
-* As a User I will be able to see the most used unique words in a given page.
+##### Use Case 6: As a User I will be able to see the most used unique words in a given page. <a name=uc1 />
+|  Category | Description |   
+|---|---|  
+| **Assigned To** | No one |
+| **Description** | Create a tf-idf module to display a table or histogram with most used unique words in a page. |
+| **Related Artifacts** | |
+##### Test Cases
+* Do something
 
-* As a User I will be able to see a visualization (n-gram graph) of n number of search terms which charts the monthly occurrence of the search term or phrase over time from a given page
+##### Use Case 7: As a User I will be able to see a visualization (n-gram graph) of n number of search terms which charts the monthly occurrence of the search term or phrase over time from a given page and analyze it <a name=uc1 />
+|  Category | Description |   
+|---|---|  
+| **Assigned To** | No one |
+| **Description** | Create a n-gram graph which will be displayed in the webpage. User should be able to deep dive into the graph and see the frequencies of which search terms are used and which pages use them.|
+| **Related Artifacts** | |
+##### Test Cases
+* Do something
 
-* As a User I will be able to analyze the visualization of the n-gram graph and see the frequencies of which search terms are used and which pages use them.
-
-*As a User I will be able to view the analysis in a Spark Notebook
+##### Use Case 7: As a User I will be able to view the analysis in a Spark Notebook <a name=uc1 />
+|  Category | Description |   
+|---|---|  
+| **Assigned To** | No one |
+| **Description** | Make sure features are usable with Spark Notebook. |
+| **Related Artifacts** | |
+##### Test Cases
+* Do something
  
-Requirement 3: The user will be able to enter a keyword or phrase into a search box to traverse the WARC file, and information matching the term will be displayed to the user.
-
-
-Requirement 4: Using SparkX graph library, the user will be able to show a network graph of the sources in the WARC File
-
-Requirement 5: The user will be able to call up a ranking of the most commonly used words in the WARC file
-
-Requirement 6: The system will extract archiving dates from HTML files to show the date the file was archived. The date will be shown on search results.
-
-Requirement 7: The system will be able to analyze how many times an exact match of a string occurs in the corpus of the article.
-
-Requirement 8: The system will work nicely with Spark-notebook 
-
-## Technical Resources
-
-## Similar Products
