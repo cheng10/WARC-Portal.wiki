@@ -1,5 +1,25 @@
 ## User/ Use Cases
-##### Use Case 1: As a User I can search through web page contents extracted from WARC files by a keyword or phrase. <a name=uc1 />
+### Access
+##### Use Case 1: As a User I want to access the WARC portal through my browser so that I can use it in any environment.
+|  Category | Description |   
+|---|---|  
+| **Assigned To** | No one |
+| **Description** | Create a web application that allows for interaction with our analytical tools. |
+| **Related Artifacts** | |
+##### Test Cases
+* Do something
+
+##### Use Case 9: As a User I will to access the interface in a Spark notebook so that I can explore and analyse the portal. <a name=uc1 />
+|  Category | Description |   
+|---|---|  
+| **Assigned To** | No one |
+| **Description** | Make sure features are usable with Spark Notebook. |
+| **Related Artifacts** | |
+##### Test Cases
+* Do something
+
+### Search
+##### Use Case 1: As a User I want to be able to browse through a list of archived web pages of a WARC collection. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
@@ -8,11 +28,20 @@
 ##### Test Cases
 * Do something
 
-##### Use Case 2: As a User I can look through the extracted images from a webpage and look at the metadata. <a name=uc1 />
+##### Use Case 1: As a User I want to be able to browse through a list of archived web pages of a WARC collection. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
-| **Description** | The user should be able to see the metadata of all images displayed on the page. This includes location, dates, captions. |
+| **Description** | User should be browse through web pages that will be presented on the main page. |
+| **Related Artifacts** | |
+##### Test Cases
+* Do something
+
+##### Use Case 2: As a User I want to be able to search through a list of archived web pages by entering a search query. <a name=uc1 />
+|  Category | Description |   
+|---|---|  
+| **Assigned To** | No one |
+| **Description** | The user should be able to search for specific web pages by entering a keyword which matches a word in the web page's content or by URL or date. |
 | **Related Artifacts** | |
 ##### Test Cases
 * Do something
@@ -71,12 +100,4 @@
 ##### Test Cases
 * Do something
 
-##### Use Case 9: As a User I will be able to view the analysis in a Spark Notebook <a name=uc1 />
-|  Category | Description |   
-|---|---|  
-| **Assigned To** | No one |
-| **Description** | Make sure features are usable with Spark Notebook. |
-| **Related Artifacts** | |
-##### Test Cases
-* Do something
  
