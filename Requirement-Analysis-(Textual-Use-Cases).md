@@ -1,6 +1,7 @@
-## User/ Use Cases
+## User Stories
+
 ### Access
-##### Use Case 1: As a User I want to access the WARC portal through my browser so that I can use it in any environment.
+##### User Story 1: As a User I want to access the WARC portal through my browser so that I can use it in any environment.
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
@@ -9,7 +10,7 @@
 ##### Test Cases
 * Do something
 
-##### Use Case 9: As a User I will to access the interface in a Spark notebook so that I can explore and analyse the portal. <a name=uc1 />
+##### User Story 2: As a User I will to access the interface in a Spark notebook so that I can explore and analyse the portal. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
@@ -18,17 +19,8 @@
 ##### Test Cases
 * Do something
 
-### Search
-##### Use Case 1: As a User I want to be able to browse through a list of archived web pages of a WARC collection. <a name=uc1 />
-|  Category | Description |   
-|---|---|  
-| **Assigned To** | No one |
-| **Description** | User should be able to search through web pages by a keyword or by date. The User should see a list of pages that are relevant and grouped by domain. |
-| **Related Artifacts** | |
-##### Test Cases
-* Do something
-
-##### Use Case 1: As a User I want to be able to browse through a list of archived web pages of a WARC collection. <a name=uc1 />
+### Search and Browsing
+##### User Story 3: As a User I want to be able to browse through a list of archived web pages of a WARC collection. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
@@ -37,7 +29,7 @@
 ##### Test Cases
 * Do something
 
-##### Use Case 2: As a User I want to be able to search through a list of archived web pages by entering a search query. <a name=uc1 />
+##### User Story 4: As a User I want to be able to search through a list of archived web pages by entering a search query. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
@@ -46,7 +38,7 @@
 ##### Test Cases
 * Do something
 
-##### Use Case 3: As a User I will not see duplicate archived pages when searching through the web archives. <a name=uc1 />
+##### User Story 5: As a User I will not see duplicate archived pages when searching through the web archives. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
@@ -55,7 +47,7 @@
 ##### Test Cases
 * Do something
 
-##### Use Case 4: As a User I should be able to see the date when a webpage was crawled. <a name=uc1 />
+##### User Story 6: As a User I should be able to see the date when a webpage was crawled. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
@@ -64,7 +56,17 @@
 ##### Test Cases
 * Do something
 
-##### Use Case 5: As a User I should be able to see a visualization of the link graph of the network in a collection. <a name=uc1 />
+##### User Story 7: As a User I want to be able to search through a list of archived web pages by entering a search query. <a name=uc1 />
+|  Category | Description |   
+|---|---|  
+| **Assigned To** | No one |
+| **Description** | The user should be able to search for specific web pages by entering a keyword which matches a word in the web page's content or by URL or date. |
+| **Related Artifacts** | |
+##### Test Cases
+* Do something
+
+### Analysis
+##### User Story 8: As a User I can look through the extracted images from a webpage and look at the metadata. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
@@ -73,7 +75,7 @@
 ##### Test Cases
 * Do something
 
-##### Use Case 6: As a User I should be able to see a visualization of the link graph of the network in a collection. <a name=uc1 />
+##### User Story 9: As a User I should be able to see a visualization of the link graph of the network in a collection. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
@@ -82,7 +84,7 @@
 ##### Test Cases
 * Do something
 
-##### Use Case 7: As a User I will be able to see the most used unique words in a given page. <a name=uc1 />
+##### User Story 10: As a User I will be able to see the most used unique words in a given page. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
@@ -91,7 +93,7 @@
 ##### Test Cases
 * Do something
 
-##### Use Case 8: As a User I will be able to see a visualization (n-gram graph) of n number of search terms which charts the monthly occurrence of the search term or phrase over time from a given page and analyze it <a name=uc1 />
+##### User Story 11: As a User I will be able to see a visualization (n-gram graph) of n number of search terms which charts the monthly occurrence of the search term or phrase over time from a given page and analyze it <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
