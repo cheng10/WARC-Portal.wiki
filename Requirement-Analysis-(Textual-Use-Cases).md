@@ -8,7 +8,7 @@
 | **Description** | Create a web application that allows for interaction with our analytical tools. |
 | **Related Artifacts** | |
 ##### Test Cases
-* Host web server at a certain URL and ensure that it responds with our application and a 200 OK.
+* Host web server at a certain URL and ensure that it responds with a 200 OK and our application.
 
 ##### User Story 2: As a User I will to access the interface in a Spark notebook so that I can explore and analyse the portal. <a name=uc1 />
 |  Category | Description |   
@@ -92,9 +92,18 @@
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
-| **Description** | Create a n-gram graph which will be displayed in the webpage. User should be able to deep dive into the graph and see the frequencies of which search terms are used and which pages use them.|
+| **Description** | Create a n-gram graph which will be displayed in the webpage. |
 | **Related Artifacts** | |
 ##### Test Cases
-* Create a WARC collection containing known frequencies of word usage across a page and across their times. Ensure that the visualized graph contains the expected frequencies
+* Create a WARC collection containing known frequencies of word usage across a page and across their times. Create a n-gram graph with known used words and ensure that the visualized graph contains the expected frequencies
+* Create a WARC collection containing known frequencies of word usage across a page and across their times. Create a n-gram graph with known unused words and ensure that the visualized graph is empty.
+
+##### User Story 10: As a User I will be able to drill into a n-gram graph and see number of frequencies and documents that contain the phrases. <a name=uc1 />
+|  Category | Description |   
+|---|---|  
+| **Assigned To** | No one |
+| **Description** | User should be able to deep dive into the graph and see the frequencies of which search terms are used and which pages use them.|
+| **Related Artifacts** | |
+##### Test Cases
 
  
