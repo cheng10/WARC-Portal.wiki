@@ -1,3 +1,9 @@
+#Meetings
+* Client Meeting 1 | September 19th, 2016
+* Diego Hadoop Meeting | September 23rd, 2016
+* Client Meeting 2 | September 23rd, 2016
+
+
 # Client Meeting 1
 ## September 19th, 2016 | CSC 3-26
 
@@ -76,7 +82,7 @@ Collaborators will email usernames.
 # Diego Meeting
 ## September 23rd, 2016 | CSC 3-26
 
-***Attendance: Mate, Cheng, Kevin, Meysam, Diego
+***Attendance: Mate, Cheng, Kevin, Diego***
 
 ***
 
@@ -90,4 +96,9 @@ Ask Eleni for more resources regarding higher file size and more machines.
 
 Probably make Django backend, web front end (leaning towards React), and Hadoop running on server. All on one server for now.
 
+# Client Meeting #2
+## September 23rd, 2016 | Cameron
 
+***Attendance: Adriano, Cheng, Kevin, Dr. Qasim***
+
+***
