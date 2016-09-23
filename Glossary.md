@@ -2,4 +2,6 @@
 **ARC** is a file format for storing web crawls as sequences of content blocks. It was developed in 1996 by Internet Archive.  
 **WARC** = Web ARChive  
 **Warcbase** is an open-source platform for managing web archives built on Hadoop and HBase.  
-**Hadoop**: The Apache Hadoop software library is a framework that allows for the distributed processing of large data sets across clusters of computers using simple programming models. 
+**Hadoop**: The Apache Hadoop software library is a framework that allows for the distributed processing of large data sets across clusters of computers using simple programming models.  
+**Spark**: Apache Spark is a fast and general engine for big data processing, with built-in modules for streaming, SQL, machine learning and graph processing.  
+**Spark Note**: The Spark Notebook is an interactive web-based editor that can combine Scala code, SQL queries, Markup and JavaScript in a collaborative manner to explore, analyse and learn from massive data sets.
