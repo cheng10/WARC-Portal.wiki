@@ -120,6 +120,7 @@ collection = units for individuals. Could have one or more warc file.
 Login to keep user's own collections. Bare minimum admin login.
 
 n-gram not as high priority. tf-idf is high priority.
+Priority is tf-idf, basic searching, image extraction, dupes then linkgraph and n-gram graph are low
 
 link graph get back to us
 
