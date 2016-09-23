@@ -77,7 +77,7 @@
 | **Description** | We will create a graph where the nodes are the web pages and the edges are whenever a web page links to another web page. Look into using GraphX to create this visualization in conjunction with the existing Warcbase link graph extraction functionality. |
 | **Related Artifacts** | |
 ##### Test Cases
-* 
+* Create a sample WARC collection and ensure that a visualization can be created.
 
 ##### User Story 9: As a User I will be able to see the most used unique words in a given page as a graph. <a name=uc1 />
 |  Category | Description |   
@@ -105,5 +105,6 @@
 | **Description** | User should be able to deep dive into the graph and see the frequencies of which search terms are used and which pages use them.|
 | **Related Artifacts** | |
 ##### Test Cases
-
+* Create a n-gram graph for a WARC collection with known frequencies and page usage and ensure the graph matches the expected frequencies.
+* Create a n-gram graph for a phrase that is unused and ensure that you cannot drill down further.
  
