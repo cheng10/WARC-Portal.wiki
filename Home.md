@@ -12,4 +12,5 @@
     * [Sequence Diagram](https://github.com/cheng10/WARC-Portal/wiki/Sequence-Diagram)
 3. Project Management
     * [Project plan and User roles](https://github.com/cheng10/WARC-Portal/wiki/Project-Management-Document)
+
 ##Sprint 2
