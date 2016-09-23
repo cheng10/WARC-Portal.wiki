@@ -1,7 +1,7 @@
 #Meetings
-* Client Meeting 1 | September 19th, 2016
-* Diego Hadoop Meeting | September 23rd, 2016
-* Client Meeting 2 | September 23rd, 2016
+* [Client Meeting 1 | September 19th, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#client-meeting-1)
+* [Diego Hadoop Meeting | September 23rd, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#diego-meeting)
+* [Client Meeting 2 | September 23rd, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#client-meeting-2)
 
 
 # Client Meeting 1
