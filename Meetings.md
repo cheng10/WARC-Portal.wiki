@@ -72,3 +72,22 @@ Non-existent
 2. GitHub
 
 Collaborators will email usernames.
+
+# Diego Meeting
+## September 23rd, 2016 | CSC 3-26
+
+***Attendance: Mate, Cheng, Kevin, Meysam, Diego
+
+***
+
+Hadoop is offline framework so cannot do real time analytics.
+
+Spark Apache can be used in real time. 
+
+Hadoop has a bunch of scheduled jobs which it uses to populate a database. Webpage then talks to a backend which queries the database. 
+
+Ask Eleni for more resources regarding higher file size and more machines.
+
+Probably make Django backend, web front end (leaning towards React), and Hadoop running on server. All on one server for now.
+
+
