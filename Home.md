@@ -1,5 +1,5 @@
 #Welcome to the WARC-Portal wiki!
-[Meeting Minutes]
+[Meeting Minutes](https://github.com/cheng10/WARC-Portal/wiki/Meetings)
 ##Sprint 1
 1. [Requirements Document](https://github.com/cheng10/WARC-Portal/wiki/Requirements)
     * [Overview & Resources](https://github.com/cheng10/WARC-Portal/wiki/Requirements)
