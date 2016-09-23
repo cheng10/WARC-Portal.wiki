@@ -1,5 +1,7 @@
 # Developer Roles
 
+### GANTT Chart: 
+
 ## Mate Verunica
 
 ## Cheng Chen
