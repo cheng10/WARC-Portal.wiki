@@ -102,3 +102,31 @@ Probably make Django backend, web front end (leaning towards React), and Hadoop 
 ***Attendance: Adriano, Cheng, Kevin, Dr. Qasim***
 
 ***
+
+browsing has filters
+
+Uploading: select which warc files you want 
+
+User auth: perform all computation and store in backend
+
+Landing: similar to webarchive.ca and webarchive.prg.uk
+
+Images: separate image search. Any image that has fire in name or metadata. Do not search documents. 
+
+tf-idf: search only through a collection or everything.
+
+collection = units for individuals. Could have one or more warc file.
+
+Login to keep user's own collections. Bare minimum admin login.
+
+n-gram not as high priority. tf-idf is high priority.
+
+link graph get back to us
+
+Spark notebook: GONEZO
+
+real tiem queries: no need right now.
+
+Publishing date of the website not crawl date.
+
+Search filters.
