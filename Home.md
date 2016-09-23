@@ -3,9 +3,9 @@
 ##Sprint 1
 1. [Requirements Document](https://github.com/cheng10/WARC-Portal/wiki/Requirements)
     * [Overview & Resources](https://github.com/cheng10/WARC-Portal/wiki/Requirements)
+    * [Glossary](https://github.com/cheng10/WARC-Portal/wiki/Glossary)
     * [User Stories](https://github.com/cheng10/WARC-Portal/wiki/Requirement-Analysis-(Textual-Use-Cases))
     * [Storyboarding](https://github.com/cheng10/WARC-Portal/wiki/Storyboard)
-    * [Glossary](https://github.com/cheng10/WARC-Portal/wiki/Glossary)
 2. Software-Design Document
     * [Component Level Diagram](https://github.com/cheng10/WARC-Portal/wiki/Component-Level-Diagram)
     * [Class UML Diagram](https://github.com/cheng10/WARC-Portal/wiki/Class-UML-Diagram)
