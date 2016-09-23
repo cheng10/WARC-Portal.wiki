@@ -3,7 +3,7 @@
     * [Overview & Resources](https://github.com/cheng10/WARC-Portal/wiki/Requirements)
     * [User Stories](https://github.com/cheng10/WARC-Portal/wiki/Requirement-Analysis-(Textual-Use-Cases))
     * [Storyboard](https://github.com/cheng10/WARC-Portal/wiki/Storyboard)
-    * [Glossary](https://github.com/cheng10/WARC-Portal/wiki/Storyboard)
+    * [Glossary](https://github.com/cheng10/WARC-Portal/wiki/Glossary)
 * [Software & Design Document](https://github.com/cheng10/WARC-Portal/wiki#sprint-1)
     * [Component Level Diagram](https://github.com/cheng10/WARC-Portal/wiki/Component-Level-Diagram)
     * [Class UML Diagram](https://github.com/cheng10/WARC-Portal/wiki/Class-UML-Diagram)
