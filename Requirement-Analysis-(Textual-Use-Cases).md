@@ -26,7 +26,7 @@
 |---|---|  
 | **Assigned To** | No one |
 | **Description** | Also called temporal browsing. See wayback machine. |
-| **Related Artifacts** | |
+| **Related Artifacts** | US2 |
 ##### Test Cases
 * Click on a item on the list and it ensure it links to the archived webpage.
 
@@ -35,7 +35,7 @@
 |---|---|  
 | **Assigned To** | No one |
 | **Description** | The user should be able to search for specific web pages by entering a keyword which matches a word in the web page's content or by URL or date. |
-| **Related Artifacts** | |
+| **Related Artifacts** | US2 |
 ##### Test Cases
 * Create a sample WARC collection containing a unique phrase. Query the archives with the phrase and ensure that the matching webpage is returned.
 * Create a sample WARC collection that does not contain a certain URL or phrase. Query the archives with this phrase and ensure that no matches are returned.
@@ -55,7 +55,7 @@
 |---|---|  
 | **Assigned To** | No one |
 | **Description** | There should be a filter on the side which we contains checkboxes for the filters. |
-| **Related Artifacts** | |
+| **Related Artifacts** | US2 |
 ##### Test Cases
 * Create a sample WARC collection containing PDFs. Filter on PDFs and ensure each item in the collection is shown on the page. Filter on HTML and ensure no HTML files are shown.
 * Create a sample WARC collection containing HTML files. Filter on HTML and ensure each item in the collection is shown on the page. Filter on PDFand ensure no PDF files are shown
@@ -65,7 +65,7 @@
 |---|---|  
 | **Assigned To** | No one |
 | **Description** | Archived webpages in the list should show the publishing date. |
-| **Related Artifacts** | |
+| **Related Artifacts** | US2 |
 ##### Test Cases
 * Create a sample WARC collection with known dates of when they were crawled through and ensure these dates match with all the pages displayed in the list of archives.
 
@@ -75,7 +75,7 @@
 |---|---|  
 | **Assigned To** | No one |
 | **Description** | These Collections should contain WARC files that the user selected and the user can then search, run visualizations, and filter on only these WARC files. |
-| **Related Artifacts** | |
+| **Related Artifacts** | US1 |
 ##### Test Cases
 * Create a set of WARC files and select them to create a collection. Ensure this collection is listed and contains the set of WARC files selected.
 * Create a collection of a registered user. Ensure another registered User cannot see the first user's collection.
@@ -115,7 +115,7 @@
 |---|---|  
 | **Assigned To** | No one |
 | **Description** | User should be able to deep dive into the graph and see the frequencies of which search terms are used and which pages use them.|
-| **Related Artifacts** | |
+| **Related Artifacts** | US11 |
 ##### Test Cases
 * Create a n-gram graph for a WARC collection with known frequencies and page usage and ensure the graph matches the expected frequencies.
 * Create a n-gram graph for a phrase that is unused and ensure that you cannot drill down further.
