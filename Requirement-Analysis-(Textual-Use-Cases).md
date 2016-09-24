@@ -1,26 +1,7 @@
 ## User Stories
 
-### Access
-#### User Story 1: As a User I want to access the WARC portal through my browser so that I can use it in any environment.
-|  Category | Description |   
-|---|---|  
-| **Assigned To** | No one |
-| **Description** | Create a web application that allows for interaction with our analytical tools. |
-| **Related Artifacts** | |
-##### Test Cases
-* Host web server at a certain URL and ensure that it responds with a 200 OK and our application.
-
-#### User Story 2: As a User I will to access the interface in a Spark notebook so that I can explore and analyse the portal. <a name=uc1 />
-|  Category | Description |   
-|---|---|  
-| **Assigned To** | No one |
-| **Description** | Make sure features are usable with Spark Notebook. |
-| **Related Artifacts** | |
-##### Test Cases
-* Query the web server with a request to search through the WARC collections. Repeat in the Spark notebook and check that both responses are the same.
-
 ### Search and Browsing
-#### User Story 3: As a User I want to be able to browse through a list of archived web pages of a WARC collection. <a name=uc1 />
+#### User Story 3: As a User I want to be able to see a page with a list of all archived web pages. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
@@ -29,6 +10,15 @@
 ##### Test Cases
 * Create a WARC collection and upload it to the web server. Browse the list of web pages and ensure that only the sample collection is there.
 *Delete all collections and ensure there are no archives available to browse.
+
+#### User Story 3: As a User I want to be able to click on a archived webpage in the list and browse through the archived webpage. <a name=uc1 />
+|  Category | Description |   
+|---|---|  
+| **Assigned To** | No one |
+| **Description** | Also called temporal browsing. See wayback machine. |
+| **Related Artifacts** | |
+##### Test Cases
+* Click on a item on the list and it ensure it links to the archived webpage.
 
 #### User Story 4: As a User I want to be able to search through a list of archived web pages by entering a search query. <a name=uc1 />
 |  Category | Description |   
@@ -40,14 +30,25 @@
 * Create a sample WARC collection containing a unique phrase. Query the archives with the phrase and ensure that the matching webpage is returned.
 * Create a sample WARC collection that does not contain a certain URL or phrase. Query the archives with this phrase and ensure that no matches are returned.
 
-#### User Story 5: As a User I will not see duplicate archived pages when searching through the web archives. <a name=uc1 />
+#### User Story 4: As a User I want to be able to search through a list of images contained in the web archives. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
-| **Description** | When browsing, should not see pages that are the same. This means that the body of the HTML page matches the HTML page of another. Different style sheets with the same body content do not constitute as different pages. |
+| **Description** | The user should be able to search for specific images using a keyword or phrase. This keyword must match a word in the image's metadata. Do not include images do not match but might be on a document that contains the keyword or phrase. |
 | **Related Artifacts** | |
 ##### Test Cases
-* Create a sample WARC collection containing multiple links to the same archived page. Search for this page with multiple archives and ensure only one page is returned.
+* Create a sample WARC collection containing images with a specific word in the metadata. Search with the specific keyword and ensure all images in the collection appear in the list.
+* Search using a word that is not contained in the WARC 
+
+#### User Story 5: As a User I want to be able to filter on the list by type of file (PDF, HTML) and domains. <a name=uc1 />
+|  Category | Description |   
+|---|---|  
+| **Assigned To** | No one |
+| **Description** | There should be a filter on the side which we contains checkboxes for the filters. |
+| **Related Artifacts** | |
+##### Test Cases
+* Create a sample WARC collection containing PDFs. Filter on PDFs and ensure each item in the collection is shown on the page. Filter on HTML and ensure no HTML files are shown.
+* Create a sample WARC collection containing HTML files. Filter on HTML and ensure each item in the collection is shown on the page. Filter on PDFand ensure no PDF files are shown
 
 #### User Story 6: As a User I should be able to see the date when a webpage was crawled. <a name=uc1 />
 |  Category | Description |   
