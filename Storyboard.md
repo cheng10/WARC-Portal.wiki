@@ -1,1 +1,1 @@
-![Storyboard](WARC-Portal/_doc/storyboard.png)
+![Storyboard](https://raw.githubusercontent.com/cheng10/WARC-Portal/master/_doc/storyboard.png?token=AKXgY0HoJjzDBW5Fj3dgIq0vHjc7DqETks5X8BevwA%3D%3D)
