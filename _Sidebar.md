@@ -9,6 +9,6 @@
     * [Component Level Diagram](https://github.com/cheng10/WARC-Portal/wiki/Component-Level-Diagram)
     * [Class UML Diagram](https://github.com/cheng10/WARC-Portal/wiki/Class-UML-Diagram)
     * [Sequence Diagram](https://github.com/cheng10/WARC-Portal/wiki/Sequence-Diagram)
-* [Project Management](https://github.com/cheng10/WARC-Portal/wiki#sprint-1)
+* [Project Management](https://github.com/cheng10/WARC-Portal/wiki/Project-Management-Document)
     * [Project plan and User roles](https://github.com/cheng10/WARC-Portal/wiki/Project-Management-Document)
 * [Meeting notes](https://github.com/cheng10/WARC-Portal/wiki/Meetings)
