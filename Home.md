@@ -2,6 +2,7 @@
 [Meeting Minutes](https://github.com/cheng10/WARC-Portal/wiki/Meetings)
 ##Sprint 1
 *(Only Overview and Component Level Diagram are created for Sprint 1 Design Document. Rest will follow in Sprint 2)
+
 1. [Requirements Document](https://github.com/cheng10/WARC-Portal/wiki/Requirements)
     * [Overview & Resources](https://github.com/cheng10/WARC-Portal/wiki/Requirements)
     * [Glossary](https://github.com/cheng10/WARC-Portal/wiki/Glossary)
