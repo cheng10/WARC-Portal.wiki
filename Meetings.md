@@ -3,7 +3,6 @@
 * [Diego Hadoop Meeting | September 23rd, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#diego-meeting)
 * [Client Meeting 2 | September 23rd, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#client-meeting-2)
 
-
 # Client Meeting 1
 ## September 19th, 2016 | CSC 3-26
 
@@ -131,3 +130,36 @@ real tiem queries: no need right now.
 Publishing date of the website not crawl date.
 
 Search filters.
+
+# TA Meeting 1
+## September 27rd, 2016 | CSC
+
+***Attendance: Adriano, Kevin, Mate, Meysam***
+
+***
+Feedback will be released soon, after vetting from Dr. Stroulia.
+
+Wiki is very organized +1
+
+At a very high level of detail, this means:
+1) uploading the data (WARC files) to HDFS and unzipping them
+2) developing a set of map-reduce processes to analyze the files (we will have to unzip the WARC archives before hand) and collect meta-data about them like
+- image properties (dates, sizes, captions, color histograms) - http://hipi.cs.virginia.edu/ (may be an overkill)
+- HTML files (dates, sizes, headers, word histograms, n-grams) -see http://www.ibm.com/developerworks/library/bd-mapreduce/
+- ...
+3) developing a typical web-based application to search through the extracted data (which should be stored in a database like MySQL likely)
+
+Talked about MAP REDUCE
+
+React front end
+Django / Python back-end
+MySQL database
+
+S2 requirements 
+* UML
+* Requirements
+* Front End -- Walking skeleton
+* Project Management: manage the user stories, and plan it around midterms. Task assigned plan for the third sprint! 
+
+For the next sprint, we are expected to learn everything. Learn the minimum amount to get your hands dirty with the specialization. Next week is the learning week.
+
