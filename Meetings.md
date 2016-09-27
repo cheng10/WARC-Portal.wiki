@@ -2,6 +2,7 @@
 * [Client Meeting 1 | September 19th, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#client-meeting-1)
 * [Diego Hadoop Meeting | September 23rd, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#diego-meeting)
 * [Client Meeting 2 | September 23rd, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#client-meeting-2)
+* [TA Meeting 1 | September 27th, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#ta-meeting-1)
 
 # Client Meeting 1
 ## September 19th, 2016 | CSC 3-26
@@ -162,4 +163,3 @@ S2 requirements
 * Project Management: manage the user stories, and plan it around midterms. Task assigned plan for the third sprint! 
 
 For the next sprint, we are expected to learn everything. Learn the minimum amount to get your hands dirty with the specialization. Next week is the learning week.
-
