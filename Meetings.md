@@ -3,7 +3,7 @@
 * [Diego Hadoop Meeting | September 23rd, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#diego-meeting)
 * [Client Meeting 2 | September 23rd, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#client-meeting-2)
 * [TA Meeting 1 | September 27th, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#ta-meeting-1)
-* [Team Meeting | October 3rd, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#team-meeting-oct3)  
+* [Team Meeting Oct 3| October 3rd, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#team-meeting-oct3)  
 
 # Client Meeting 1
 ## September 19th, 2016 | CSC 3-26
