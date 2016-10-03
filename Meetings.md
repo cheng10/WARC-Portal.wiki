@@ -165,7 +165,7 @@ S2 requirements
 
 For the next sprint, we are expected to learn everything. Learn the minimum amount to get your hands dirty with the specialization. Next week is the learning week.
 
-# Team Meeting Oct 3
+# Team Meeting Oct3
 ## October 3rd, 2016 | CS
 
 ***Attendance: Mate, Adriano, Kevin, Cheng***
