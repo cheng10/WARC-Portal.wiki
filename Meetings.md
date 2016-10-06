@@ -188,3 +188,9 @@ For the next sprint, we are expected to learn everything. Learn the minimum amou
 
 ***Attendance: Mate, Adriano, Cheng, Eleni***
 ***
+
+* Purpose of meeting to catch up
+* She wants real dataset from client
+* Wants us to be ambitious if we can 
+* IBM Watson integration
+* Really wants us to tell a story with our data
