@@ -14,7 +14,7 @@
     * [Project plan and User roles](https://github.com/cheng10/WARC-Portal/wiki/Project-Management-Document)
 
 ##Sprint 2
-1. [Requirements Document](https://github.com/cheng10/WARC-Portal/wiki/Requirements)
+1. Requirements Document
     * [Overview & Resources](https://github.com/cheng10/WARC-Portal/wiki/Requirements)
     * [Glossary](https://github.com/cheng10/WARC-Portal/wiki/Glossary)
     * [User Stories](https://github.com/cheng10/WARC-Portal/wiki/Requirement-Analysis-(Textual-Use-Cases))
