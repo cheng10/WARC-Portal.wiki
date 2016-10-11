@@ -188,7 +188,10 @@ For the next sprint, we are expected to learn everything. Learn the minimum amou
 ***Attendance: Adriano, Cheng, Kevin, Mate, Meysam***
 ***
 
-* 
+* UML
+* let frontend talks to backend
+* build Django models
+* setup MySQL to Django
 
 
 # Professor Meeting 1
