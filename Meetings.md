@@ -137,7 +137,7 @@ Search filters.
 # TA Meeting 1
 ## September 27rd, 2016 | CSC
 
-***Attendance: Adriano, Kevin, Mate, Meysam***
+***Attendance: Adriano, Cheng, Kevin, Mate, Meysam***
 
 ***
 Feedback will be released soon, after vetting from Dr. Stroulia.
@@ -185,7 +185,7 @@ For the next sprint, we are expected to learn everything. Learn the minimum amou
 # TA Meeting 3
 ## October 11th, 2016 | CS
 
-***Attendance: Cheng, Kevin, Mate, Adriano, Meysam***
+***Attendance: Adriano, Cheng, Kevin, Mate, Meysam***
 ***
 
 * 
