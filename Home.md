@@ -1,5 +1,6 @@
 #Welcome to the WARC-Portal wiki!
 [Meeting Minutes](https://github.com/cheng10/WARC-Portal/wiki/Meetings)
+[Feedback] (https://github.com/cheng10/WARC-Portal/wiki/Sprint-Marks-and-Feedbacks)
 ##Sprint 1
 *(Only Overview and Component Level Diagram are created for Sprint 1 Design Document. Rest will follow in Sprint 2)
 
