@@ -24,6 +24,8 @@
     * [Component Level Diagram](https://github.com/cheng10/WARC-Portal/wiki/Component-Level-Diagram)
     * [Class UML Diagram](https://github.com/cheng10/WARC-Portal/wiki/Class-UML-Diagram)
     * [Sequence Diagram](https://github.com/cheng10/WARC-Portal/wiki/Sequence-Diagram)
+    * [Database Schema] (https://github.com/cheng10/WARC-Portal/wiki/Database-Plan)
+    * [Minimum Viable Prototype Specification] (https://github.com/cheng10/WARC-Portal/wiki/Minimum-Viable-Prototype-(MVP))
 3. Project Management
     * [Project plan and User roles](https://github.com/cheng10/WARC-Portal/wiki/Project-Management-Document)
 4. Relevant Commits
