@@ -9,11 +9,22 @@
     * [User Stories](https://github.com/cheng10/WARC-Portal/wiki/Requirement-Analysis-(Textual-Use-Cases))
     * [Storyboarding](https://github.com/cheng10/WARC-Portal/wiki/Storyboard)
 2. Software-Design Document 
+    * [Overview](https://github.com/cheng10/WARC-Portal/wiki/design-overview)
+3. Project Management
+    * [Project plan and User roles](https://github.com/cheng10/WARC-Portal/wiki/Project-Management-Document)
+
+##Sprint 2
+1. [Requirements Document](https://github.com/cheng10/WARC-Portal/wiki/Requirements)
+    * [Overview & Resources](https://github.com/cheng10/WARC-Portal/wiki/Requirements)
+    * [Glossary](https://github.com/cheng10/WARC-Portal/wiki/Glossary)
+    * [User Stories](https://github.com/cheng10/WARC-Portal/wiki/Requirement-Analysis-(Textual-Use-Cases))
+    * [Storyboarding](https://github.com/cheng10/WARC-Portal/wiki/Storyboard)
+2. Software-Design Document 
     * [Overview](https://github.com/cheng10/WARC-Portal/wiki/design-overview)*
     * [Component Level Diagram](https://github.com/cheng10/WARC-Portal/wiki/Component-Level-Diagram)*
     * [Class UML Diagram](https://github.com/cheng10/WARC-Portal/wiki/Class-UML-Diagram)
     * [Sequence Diagram](https://github.com/cheng10/WARC-Portal/wiki/Sequence-Diagram)
 3. Project Management
     * [Project plan and User roles](https://github.com/cheng10/WARC-Portal/wiki/Project-Management-Document)
+4. Relevant Commits
 
-##Sprint 2
