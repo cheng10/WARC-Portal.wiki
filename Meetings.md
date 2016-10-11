@@ -5,7 +5,6 @@
 * [TA Meeting 1 | September 27th, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#ta-meeting-1)
 * [TA Meeting 2 | October 3rd, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#ta-meeting-2)
 * [Professor Meeting 1 | October 6th, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#professor-meeting-1) 
-* [TA Meeting 3 | October 11th, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#ta-meeting-3)
 
 # Client Meeting 1
 ## September 19th, 2016 | CSC 3-26
@@ -193,6 +192,7 @@ For the next sprint, we are expected to learn everything. Learn the minimum amou
 * let frontend talks to backend
 * build Django models
 * setup MySQL to Django
+* do no put logic in controler
 
 
 # Professor Meeting 1
@@ -218,4 +218,3 @@ For the next sprint, we are expected to learn everything. Learn the minimum amou
 * Server is set up (Django and React)
 * Need to put the DB model into Django
 * Need to implement communication between Django and React ends
-* REMINDER: Make sure to follow MVC
