@@ -192,7 +192,7 @@ For the next sprint, we are expected to learn everything. Learn the minimum amou
 * let frontend talks to backend
 * build Django models
 * setup MySQL to Django
-* do no put logic in controler
+* do no put logic in controller
 
 
 # Professor Meeting 1
