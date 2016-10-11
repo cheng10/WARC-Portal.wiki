@@ -182,19 +182,6 @@ For the next sprint, we are expected to learn everything. Learn the minimum amou
 * Script to go through all uploaded WARCs upon initialization?
 * 
 
-# TA Meeting 3
-## October 11th, 2016 | CS
-
-***Attendance: Adriano, Cheng, Kevin, Mate, Meysam***
-***
-
-* UML
-* let frontend talks to backend
-* build Django models
-* setup MySQL to Django
-* do no put logic in controller
-
-
 # Professor Meeting 1
 ## October 6th, 2016 | CS
 
@@ -218,3 +205,8 @@ For the next sprint, we are expected to learn everything. Learn the minimum amou
 * Server is set up (Django and React)
 * Need to put the DB model into Django
 * Need to implement communication between Django and React ends
+- UML
+- let frontend talks to backend
+- build Django models
+- setup MySQL to Django
+- do no put logic in controller
