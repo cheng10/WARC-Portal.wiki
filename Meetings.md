@@ -182,6 +182,14 @@ For the next sprint, we are expected to learn everything. Learn the minimum amou
 * Script to go through all uploaded WARCs upon initialization?
 * 
 
+# TA Meeting 3
+## October 11th, 2016 | CS
+
+***Attendance: Cheng, Kevin, Mate, Adriano, Meysam***
+***
+
+* 
+
 
 # Professor Meeting 1
 ## October 6th, 2016 | CS
