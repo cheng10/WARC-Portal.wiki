@@ -205,3 +205,15 @@ For the next sprint, we are expected to learn everything. Learn the minimum amou
 * Wants us to be ambitious if we can 
 * IBM Watson integration
 * Really wants us to tell a story with our data
+
+# TA Meeting 3
+## October 11, 2016 | CSC 3-26
+
+***Attendance: Mate, Adriano, Cheng, Kevin, Meysam***
+***
+
+* Diagrams are being worked on
+* Last week was learning and starting the diagrams
+* Server is set up (Django and React)
+* Need to put the DB model into Django
+* Need to implement communication between Django and React ends
