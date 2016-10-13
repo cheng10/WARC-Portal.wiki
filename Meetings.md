@@ -209,6 +209,5 @@ To Do:
 * Need to implement communication between Django and React ends
 - finish UML diagrams
 - make sure frontend talks to backend correctly
-- finish building Django models
 - setup MySQL to work with Django
 - do no put logic in controller
