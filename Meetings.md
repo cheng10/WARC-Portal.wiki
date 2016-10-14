@@ -206,8 +206,8 @@ For the next sprint, we are expected to learn everything. Learn the minimum amou
 * Server is set up (Django and React)
 
 To Do:
-* Need to put the DB model into Django
-* Need to implement communication between Django and React ends
+[-] Need to put the DB model into Django
+- Need to implement communication between Django and React ends
 - finish UML diagrams
 - make sure frontend talks to backend correctly
 - setup MySQL to work with Django
