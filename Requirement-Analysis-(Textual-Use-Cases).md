@@ -70,7 +70,7 @@
 * Create a sample WARC collection with known dates of when they were crawled through and ensure these dates match with all the pages displayed in the list of archives.
 
 ### Analysis
-#### User Story 8: As a Registered User I should be able to create a subset of all archived WARC files into a collection and analyze the collection only. <a name=uc1 />
+#### User Story 8: As a Registered User I should be able to create a subset of all archived WARC files called a collection and be able to search through the collection only. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
