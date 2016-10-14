@@ -82,15 +82,6 @@
 * Create a collection. Search through the list of archives and ensure only the WARC files in the collection show up.
 * Create a collection. Create a visualization and ensure only the WARC files in the collection are analyzed.
 
-#### User Story 9: As a User I should be able to see a visualization of the link graph of the network in a collection. <a name=uc1 />
-|  Category | Description |   
-|---|---|  
-| **Assigned To** | No one |
-| **Description** | We will create a graph where the nodes are the web pages and the edges are whenever a web page links to another web page. Look into using GraphX to create this visualization in conjunction with the existing Warcbase link graph extraction functionality. |
-| **Related Artifacts** | |
-##### Test Cases
-* Create a sample WARC collection and ensure that a visualization can be created.
-
 #### User Story 10: As a User I will be able to see the most used unique words in a given page as a graph. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
@@ -99,6 +90,17 @@
 | **Related Artifacts** | |
 ##### Test Cases
 * Create a WARC collection containing one page with a known number of words used. Ensure that the analyzed graph matches the expected counts of words used.
+
+### Low Priorities
+
+#### User Story 9: As a User I should be able to see a visualization of the link graph of the network in a collection. <a name=uc1 />
+|  Category | Description |   
+|---|---|  
+| **Assigned To** | No one |
+| **Description** | We will create a graph where the nodes are the web pages and the edges are whenever a web page links to another web page. Look into using GraphX to create this visualization in conjunction with the existing Warcbase link graph extraction functionality. |
+| **Related Artifacts** | |
+##### Test Cases
+* Create a sample WARC collection and ensure that a visualization can be created.
 
 #### User Story 11: As a User I will be able to see a visualization (n-gram graph) of n number of search terms which charts the monthly occurrence of the search term or phrase over time from a given page and analyze it <a name=uc1 />
 |  Category | Description |   
