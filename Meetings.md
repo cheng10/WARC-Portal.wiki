@@ -207,10 +207,10 @@ For the next sprint, we are expected to learn everything. Learn the minimum amou
 
 To Do:  
 - [x] Need to put the DB model into Django
-- [ ] Need to implement communication between Django and React ends
-- [ ] finish UML diagrams
-- [ ] make sure frontend talks to backend correctly
 - [x] setup MySQL to work with Django
+- [x] Need to implement communication between Django and React ends: using REST api
+- [ ] make sure frontend talks to backend correctly: REST api not fully implemented 
+- [ ] finish UML diagrams
 - [ ] do no put logic in controller
 
 # Architecture Meeting
