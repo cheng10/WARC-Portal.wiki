@@ -211,7 +211,7 @@ To Do:
 - [ ] finish UML diagrams
 - [ ] make sure frontend talks to backend correctly
 - [x] setup MySQL to work with Django
-- [?] do no put logic in controller
+- [ ] do no put logic in controller
 
 # Architecture Meeting
 ## October 14, 2016 | ATH 4-26
