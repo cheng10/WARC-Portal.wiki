@@ -5,6 +5,7 @@
 * [TA Meeting 1 | September 27th, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#ta-meeting-1)
 * [TA Meeting 2 | October 3rd, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#ta-meeting-2)
 * [Professor Meeting 1 | October 6th, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#professor-meeting-1) 
+* [Architecture Meeting | October 14th, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#architecture-meeting)
 
 # Client Meeting 1
 ## September 19th, 2016 | CSC 3-26
@@ -211,3 +212,16 @@ To Do:
 - make sure frontend talks to backend correctly
 - setup MySQL to work with Django
 - do no put logic in controller
+
+# Architecture Meeting
+## October 14, 2016 | ATH 4-26
+
+***Attendance: Mate, Adriano, Cheng, Kevin, Meysam, Diego, Eleni***
+***
+### Agenda
+* Hadoop - confirm that we need more nodes
+* Cybera process for getting more nodes
+* Hadoop - Class based / object oriented? How to do a class diagram.
+* Watson - API calls and resource usage
+* Requirements - Focus on core functionality.
+* Schedule meeting with Diego for a detailed discussion of Hadoop and implementation.
