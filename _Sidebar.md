@@ -15,4 +15,5 @@
     * [Project plan and User roles](https://github.com/cheng10/WARC-Portal/wiki/Project-Management-Document)
 * [Meeting notes](https://github.com/cheng10/WARC-Portal/wiki/Meetings)
     * [Sprint Feedback](https://github.com/cheng10/WARC-Portal/wiki/Sprint-Marks-and-Feedbacks) 
+* [Server Configuraton](https://github.com/cheng10/WARC-Portal/wiki/Server-Configuration)
 
