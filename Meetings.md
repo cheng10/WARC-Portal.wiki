@@ -205,13 +205,13 @@ For the next sprint, we are expected to learn everything. Learn the minimum amou
 * Last week was learning and starting the diagrams
 * Server is set up (Django and React)
 
-To Do:
-[-] Need to put the DB model into Django
-- Need to implement communication between Django and React ends
-- finish UML diagrams
-- make sure frontend talks to backend correctly
-- setup MySQL to work with Django
-- do no put logic in controller
+To Do:  
+- [x] Need to put the DB model into Django
+- [ ] Need to implement communication between Django and React ends
+- [ ] finish UML diagrams
+- [ ] make sure frontend talks to backend correctly
+- [x] setup MySQL to work with Django
+- [?] do no put logic in controller
 
 # Architecture Meeting
 ## October 14, 2016 | ATH 4-26
