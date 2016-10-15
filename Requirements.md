@@ -5,12 +5,12 @@ The University of Alberta and it's researchers have a collection of Web Archives
 http://hadoop.apache.org/ - Hadoop guide  
 http://hipi.cs.virginia.edu/ - Image properties  
 http://www.ibm.com/developerworks/library/bd-mapreduce/ - Map Reduce Resource
-https://lintool.github.io/warcbase-docs/ - Warcbase doc  
+https://lintool.github.io/warcbase-docs/ - Warcbase    
 https://github.com/lintool/warcbase - WARCbase github  
 http://webarchives.ca/about - Web archive (WALK)  
 http://warc.readthedocs.io/en/latest/ - Python Library for warc  
+http://sqoop.apache.org/ - HDFS to SQL Interface
 
 ## Similar Products
-https://lintool.github.io/warcbase-docs/ - Warcbase  
 http://archive.org/web/  
 http://www.webarchive.org.uk/ukwa/  
