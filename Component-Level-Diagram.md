@@ -1,1 +1,1 @@
-..
+![Architecture](https://github.com/cheng10/WARC-Portal/blob/master/_doc/highlevelarcv1.png)
