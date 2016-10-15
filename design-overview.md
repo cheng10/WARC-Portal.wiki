@@ -8,6 +8,7 @@ Our system operates on a cluster of servers where attached storage exists. Initi
  
 * Hadoop (including HDFS) - http://hadoop.apache.org/
 * WARCBASE - http://lintool.github.io/warcbase-docs/
+* OpenWayback - https://github.com/iipc/openwayback
 * SQOOP - http://sqoop.apache.org/
 * MySQL
 * Django
