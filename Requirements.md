@@ -10,7 +10,9 @@ https://github.com/lintool/warcbase - WARCbase github
 http://webarchives.ca/about - Web archive (WALK)  
 http://warc.readthedocs.io/en/latest/ - Python Library for warc  
 http://sqoop.apache.org/ - HDFS to SQL Interface
+http://cloud.cybera.ca/ - Cloud Platform for Testing
 
 ## Similar Products
 http://archive.org/web/  
 http://www.webarchive.org.uk/ukwa/  
+http://webarchives.ca
