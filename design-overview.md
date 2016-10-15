@@ -9,3 +9,6 @@
    - Create a link graph which shows how the website branches and uses other websites sources  
    - PDF files and their corresponding meta-data  
 * developing a typical web-based application to search through the extracted data (which should be stored in a database like MySQL likely)
+
+## Outline
+![Architecture](https://github.com/cheng10/WARC-Portal/blob/master/_doc/highlevelarcv1.png)
