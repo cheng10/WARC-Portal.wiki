@@ -1,3 +1,3 @@
-Higher resolution screens can be found under _docs in the repository.
+Higher resolution file can be found at: https://github.com/cheng10/WARC-Portal/blob/master/_doc/highlevelarcv1.png
 
-![Storyboard](https://raw.githubusercontent.com/cheng10/WARC-Portal/master/_doc/Storyboard/storyboard.png?token=AH-LB2WwRwF-2HYPL2nnHoUzsZ-rN6iLks5X8qBkwA%3D%3D)
+![Storyboard](https://raw.githubusercontent.com/cheng10/WARC-Portal/master/_doc/highlevelarcv1.png?token=AH-LBxlUnEM90_Yc9874UBRWVq6c_Lbzks5X8qCqwA%3D%3D)
