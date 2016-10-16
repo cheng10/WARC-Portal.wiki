@@ -103,9 +103,18 @@ https://trello.com/b/CMiVyXtL/warc-portal
 ##### Test Cases
 * Create a WARC collection containing one page with a known number of words used. Ensure that the analyzed graph matches the expected counts of words used.
 
+#### User Story 11: As a User I want to be able to click on searched images and look at the metadata. <a name=uc1 />
+|  Category | Description |   
+|---|---|  
+| **Assigned To** | No one |
+| **Description** | User should be click on searched through images. |
+| **Related Artifacts** | |
+##### Test Cases
+* Create image with known metadata and ensure that the metadata displayed is as expected.
+
 ### Low Priorities
 
-#### User Story 11: As a User I should be able to see a visualization of the link graph of the network in a collection. <a name=uc1 />
+#### User Story 12: As a User I should be able to see a visualization of the link graph of the network in a collection. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
@@ -114,7 +123,7 @@ https://trello.com/b/CMiVyXtL/warc-portal
 ##### Test Cases
 * Create a sample WARC collection and ensure that a visualization can be created.
 
-#### User Story 12: As a User I will be able to see a visualization (n-gram graph) of n number of search terms which charts the monthly occurrence of the search term or phrase over time from a given page and analyze it <a name=uc1 />
+#### User Story 13: As a User I will be able to see a visualization (n-gram graph) of n number of search terms which charts the monthly occurrence of the search term or phrase over time from a given page and analyze it <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
@@ -124,7 +133,7 @@ https://trello.com/b/CMiVyXtL/warc-portal
 * Create a WARC collection containing known frequencies of word usage across a page and across their times. Create a n-gram graph with known used words and ensure that the visualized graph contains the expected frequencies
 * Create a WARC collection containing known frequencies of word usage across a page and across their times. Create a n-gram graph with known unused words and ensure that the visualized graph is empty.
 
-#### User Story 13: As a User I will be able to drill into a n-gram graph and see number of frequencies and documents that contain the phrases. <a name=uc1 />
+#### User Story 14: As a User I will be able to drill into a n-gram graph and see number of frequencies and documents that contain the phrases. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
