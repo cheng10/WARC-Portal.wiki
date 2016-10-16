@@ -13,3 +13,5 @@ https://trello.com/b/CMiVyXtL/warc-portal
 [User stories 1-10 are our final feature set.](https://github.com/cheng10/WARC-Portal/wiki/Requirement-Analysis-(Textual-Use-Cases))
 
 #Storyboard
+
+https://github.com/cheng10/WARC-Portal/wiki/Storyboard
