@@ -9,3 +9,5 @@
 # Prioritized User Stories
 https://trello.com/b/CMiVyXtL/warc-portal
 (Should be public but let us know if you can't see it)
+
+User Stories 1-10 are our minimal feature set.
