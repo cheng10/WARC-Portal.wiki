@@ -12,7 +12,7 @@ https://trello.com/b/CMiVyXtL/warc-portal
 (Should be public but let us know if you can't see it)
 ![](https://github.com/cheng10/WARC-Portal/blob/master/_doc/Prioritization.png)
 
-[User stories 1-10 are our final feature set.](https://github.com/cheng10/WARC-Portal/wiki/Requirement-Analysis-(Textual-Use-Cases))
+[User stories 1-11 are our final feature set.](https://github.com/cheng10/WARC-Portal/wiki/Requirement-Analysis-(Textual-Use-Cases))
 
 #Storyboard
 
