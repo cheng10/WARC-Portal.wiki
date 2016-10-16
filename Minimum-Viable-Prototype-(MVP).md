@@ -6,6 +6,8 @@
 * Collections
 * Visualizations (tf-idf)
 
+* Other visualizations not part of MVP (n-gram, link graph)
+
 # Prioritized User Stories
 https://trello.com/b/CMiVyXtL/warc-portal
 (Should be public but let us know if you can't see it)
