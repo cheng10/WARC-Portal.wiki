@@ -6,6 +6,7 @@
 * Collections
 * Visualizations (tf-idf)
 
+
 * Other visualizations not part of MVP (n-gram, link graph)
 
 # Prioritized User Stories
