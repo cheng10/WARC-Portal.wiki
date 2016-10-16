@@ -10,4 +10,4 @@
 https://trello.com/b/CMiVyXtL/warc-portal
 (Should be public but let us know if you can't see it)
 
-User Stories 1-10 are our minimal feature set.
+[User stories 1-10 are our final feature set.](https://github.com/cheng10/WARC-Portal/wiki/Requirement-Analysis-(Textual-Use-Cases))
