@@ -29,5 +29,4 @@
     * [Minimum Viable Prototype Specification] (https://github.com/cheng10/WARC-Portal/wiki/Minimum-Viable-Prototype-(MVP))
 3. Project Management
     * [Project plan and User roles](https://github.com/cheng10/WARC-Portal/wiki/Project-Management-Document)
-4. Relevant Commits
 
