@@ -70,7 +70,7 @@
 * Create a sample WARC collection with known dates of when they were crawled through and ensure these dates match with all the pages displayed in the list of archives.
 
 ### Analysis
-#### User Story 8: As a Registered User I should be able to create a subset of all archived WARC files called a collection and be able to search through the collection only. <a name=uc1 />
+#### User Story 8: As a Registered User I should be able to create a subset of all archived WARC files called a collection. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
@@ -79,6 +79,17 @@
 ##### Test Cases
 * Create a set of WARC files and select them to create a collection. Ensure this collection is listed and contains the set of WARC files selected.
 * Create a collection of a registered user. Ensure another registered User cannot see the first user's collection.
+* Create a registered user. Ensure there are no custom collections created.
+
+#### User Story 9: As a Registered User I should be able to select my collection and only search through the collection. <a name=uc1 />
+|  Category | Description |   
+|---|---|  
+| **Assigned To** | No one |
+| **Description** | These Collections should contain WARC files that the user selected and the user can then search, run visualizations, and filter on only these WARC files. |
+| **Related Artifacts** | US1 |
+##### Test Cases
+* Create a set of WARC files and select them to create a collection. Ensure this collection is listed and contains the set of WARC files selected.
+* Create a collection of a registered user. Ensure another registered User cannot search through the first user's collection.
 * Create a collection. Search through the list of archives and ensure only the WARC files in the collection show up.
 * Create a collection. Create a visualization and ensure only the WARC files in the collection are analyzed.
 
@@ -93,7 +104,7 @@
 
 ### Low Priorities
 
-#### User Story 9: As a User I should be able to see a visualization of the link graph of the network in a collection. <a name=uc1 />
+#### User Story 11: As a User I should be able to see a visualization of the link graph of the network in a collection. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
@@ -102,7 +113,7 @@
 ##### Test Cases
 * Create a sample WARC collection and ensure that a visualization can be created.
 
-#### User Story 11: As a User I will be able to see a visualization (n-gram graph) of n number of search terms which charts the monthly occurrence of the search term or phrase over time from a given page and analyze it <a name=uc1 />
+#### User Story 12: As a User I will be able to see a visualization (n-gram graph) of n number of search terms which charts the monthly occurrence of the search term or phrase over time from a given page and analyze it <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
@@ -112,7 +123,7 @@
 * Create a WARC collection containing known frequencies of word usage across a page and across their times. Create a n-gram graph with known used words and ensure that the visualized graph contains the expected frequencies
 * Create a WARC collection containing known frequencies of word usage across a page and across their times. Create a n-gram graph with known unused words and ensure that the visualized graph is empty.
 
-#### User Story 12: As a User I will be able to drill into a n-gram graph and see number of frequencies and documents that contain the phrases. <a name=uc1 />
+#### User Story 13: As a User I will be able to drill into a n-gram graph and see number of frequencies and documents that contain the phrases. <a name=uc1 />
 |  Category | Description |   
 |---|---|  
 | **Assigned To** | No one |
