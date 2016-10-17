@@ -1,8 +1,6 @@
 # Developer Roles
 
-Current Plan Version: 1.0 (Updates Expected)
-
-_Note: Features have yet to be assigned - this will come in V2.0_
+Current Plan Version: 2.0
 
 ###[GANTT Chart](https://github.com/cheng10/WARC-Portal/blob/master/_doc/GANTT.pdf)
 
