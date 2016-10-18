@@ -4,8 +4,10 @@
 * [Client Meeting 2 | September 23rd, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#client-meeting-2)
 * [TA Meeting 1 | September 27th, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#ta-meeting-1)
 * [TA Meeting 2 | October 3rd, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#ta-meeting-2)
+* [TA Meeting 3 | October 11th, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#ta-meeting-3)
 * [Professor Meeting 1 | October 6th, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#professor-meeting-1) 
 * [Architecture Meeting | October 14th, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#architecture-meeting)
+* [TA Meeting 4 | October 18th, 2016](https://github.com/cheng10/WARC-Portal/wiki/Meetings#ta-meeting-4)
 
 # Client Meeting 1
 ## September 19th, 2016 | CSC 3-26
@@ -225,3 +227,20 @@ To Do:
 * Watson - API calls and resource usage
 * Requirements - Focus on core functionality.
 * Schedule meeting with Diego for a detailed discussion of Hadoop and implementation.
+
+# TA Meeting 4
+## October 18, 2016 | CSC 3-26
+
+***Attendance: Adriano, Cheng, Kevin, Meysam***
+***
+* Good understanding of the component design
+* Good ER Diagram and good understanding of the Logical Domain
+* Trouble with class diagram
+* Design is updated and complete 
+* React front end is up and running at warc.tech
+* Django is running, but logic is not ready
+* WARCBASE is installed, tested, and running
+* OPENWAYBACK is running, but not tested
+* Image Processor is not decided yet
+* Plan is good!
+* 
