@@ -244,3 +244,10 @@ To Do:
 * Image Processor is not decided yet
 * Plan is good!
 * 
+
+# TA Meeting 5
+## October 25, 2016 | CSC 3-26
+
+***Attendance: Adriano, Cheng, Kevin, Meate, Meysam***
+***
+*
