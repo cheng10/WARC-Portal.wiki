@@ -248,6 +248,9 @@ To Do:
 # TA Meeting 5
 ## October 25, 2016 | CSC 3-26
 
-***Attendance: Adriano, Cheng, Kevin, Meate, Meysam***
+***Attendance: Adriano, Cheng, Kevin, Mate, Meysam***
 ***
-*
+- Currently working on the infrastructure of three user stories: warc files processing
+- Met the client last week to define the MVP
+- To Do: finish 50% of the MVP in this sprint
+- Do major tests along with the development
