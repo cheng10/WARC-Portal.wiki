@@ -254,3 +254,15 @@ To Do:
 - Met the client last week to define the MVP
 - To Do: finish 50% of the MVP in this sprint
 - Do major tests along with the development
+
+
+# TA Meeting 6
+## Nov 1st, 2016 | CSC 3-26
+
+***Attendance: Adriano, Cheng, Kevin, Mate, Meysam***
+
+- 2 of 3 user stories done
+- need to deploy openwayback  
+- need to finish all user stories  
+- need to test, not mandatory to test the logic, just use selenium to do automation test  
+- have to have language specific documentation for major component, like javadoc (in our case: python)  
