@@ -30,3 +30,12 @@
 3. Project Management
     * [Project plan and User roles](https://github.com/cheng10/WARC-Portal/wiki/Project-Management-Document)
 
+##Sprint 3
+
+Implemented (Improvable) User Stories:
+US #4: Searching Through Webpages
+US #7: Date Extraction
+US #3: Webpage viewer
+US #2: List of all archived webpages
+
+Updated GANTT: https://github.com/cheng10/WARC-Portal/blob/master/_doc/GANTT.pdf 
