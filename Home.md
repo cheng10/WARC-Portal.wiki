@@ -33,9 +33,9 @@
 ##Sprint 3
 
 Implemented (Improvable) User Stories:
-* US #4: Searching Through Webpages
-* US #7: Date Extraction
-* US #3: Webpage viewer
 * US #2: List of all archived webpages
+* US #3: Webpage viewer (pywb)
+* US #4: Searching through list of all archived webpages
+* US #7: Date extraction
 
 Updated GANTT: https://github.com/cheng10/WARC-Portal/blob/master/_doc/GANTT.pdf 
