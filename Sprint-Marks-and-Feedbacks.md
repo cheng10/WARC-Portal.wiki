@@ -27,3 +27,11 @@ The team seems to be working productively and in balance.
 ### Code [15/15]
 
 ### Project Management [20/20]
+
+# Sprint 3 [100/100]
+
+### Code [65/65]
+The team is one story ahead of their plan (promised 3 stories delivered 4). They managed to finish a story from next sprint ahead of time.
+### Documentation [10/10]
+### Testing [15/15]
+### Project Management [10/10]
