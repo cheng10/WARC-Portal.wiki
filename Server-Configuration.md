@@ -1,5 +1,5 @@
 ## Django
-#### to start the django server on warc.tech
+### to start the django server on warc.tech
 ```
 1. cd ~/WARC-Portal/web_api  
 2. source venv/bin/activate  
