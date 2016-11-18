@@ -1,3 +1,11 @@
+## Django
+# to start the django server on warc.tech
+```
+1. cd ~/WARC-Portal/web_api  
+2. source venv/bin/activate  
+3. nohup ./manage.py runserver 0.0.0.0:8000 &
+```
+
 ## MySQL
 > root:myrootpass  
 > database name: warcdb  
