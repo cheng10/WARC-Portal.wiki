@@ -16,3 +16,6 @@ hadoop:hadoop
 
 ## vsftp
 warc_ftp_user:warcuserpass
+
+## tools
+https://github.com/prasmussen/gdrive
