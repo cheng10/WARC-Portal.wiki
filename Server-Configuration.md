@@ -11,6 +11,11 @@
 > database name: warcdb  
 > warcuser:mywarcpass
 
+## PostgreSQL
+> root:myrootpass  
+> database name: warcdb  
+> warcuser:mywarcpass
+
 ## Hadoop
 hadoop:hadoop
 
