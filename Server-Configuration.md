@@ -11,10 +11,13 @@
 > database name: warcdb  
 > warcuser:mywarcpass
 
-## PostgreSQL
-> root:myrootpass  
+## PostgreSQL 
 > database name: warcdb  
 > warcuser:mywarcpass
+
+> sudo -i -u warcuser
+> psql -d warcdb
+> \conninfo
 
 ## Hadoop
 hadoop:hadoop
