@@ -15,9 +15,9 @@
 > database name: warcdb  
 > warcuser:mywarcpass
 
-> sudo -i -u warcuser
-> psql -d warcdb
-> \conninfo
+> sudo -i -u warcuser  
+> psql -d warcdb  
+> \conninfo  
 
 ## Hadoop
 hadoop:hadoop
